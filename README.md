@@ -28,6 +28,27 @@ ai-cnn-image-classification/
 └── cnn_model.keras     # Saved trained model
 ```
 
+## Note on `cnn_model.keras`
+
+`cnn_model.keras` was found corrupted (0 bytes) and could not be restored in this
+repository. A real trained model exists locally (`model_lab8.keras`, ~88 MB) but
+exceeds the size this repo tracks in git, so it was not committed.
+
+The notebook itself was never executed past the initial `%pip install` cell — none
+of the data-download, model-build, training, or evaluation cells have recorded
+outputs, so there are no logged accuracy/loss figures to reference either. To
+regenerate the model and outputs:
+
+```bash
+pip install numpy tensorflow==2.15.0 keras==2.15.0 matplotlib==3.8.4
+jupyter notebook cnn_image_classification.ipynb
+```
+
+Running the notebook top to bottom downloads the Oxford 17 Category Flower
+Dataset (`https://www.robots.ox.ac.uk/~vgg/data/flowers/17/17flowers.tgz`),
+trains the CNN, and saves the result as `cnn_model.keras` (originally saved as
+`model_lab8.keras`).
+
 ## How to Run
 
 ```bash
