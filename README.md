@@ -4,7 +4,7 @@ A convolutional neural network (CNN) built with Keras/TensorFlow for multi-class
 
 ## Overview
 
-Implements a CNN pipeline — from raw image loading and augmentation through to model training, evaluation, and serialisation. The saved model allows direct inference on new images.
+Implements a CNN pipeline — from raw image loading and augmentation through to model training, evaluation, and serialisation — trained on the Oxford 17 Flower dataset (1,360 images across 17 flower categories, 80 images per class). The saved model allows direct inference on new images.
 
 ## Tech Stack
 
@@ -43,18 +43,4 @@ model = keras.models.load_model("cnn_model.keras")
 predictions = model.predict(your_image_array)
 ```
 
-## Environment
-
-Developed and tested with:
-
-- Python 3.9+
-- Jupyter Notebook / JupyterLab
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt      # if provided
-# or manually: pip install numpy pandas matplotlib scikit-learn torch torchvision
-```
-
-Open notebooks in order — each notebook builds on outputs from the previous one.
+Developed and tested with Python 3.9+.
